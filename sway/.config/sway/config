@@ -13,10 +13,8 @@ input type:touchpad {
     tap enabled
     tap_button_map lrm
     scroll_factor 0.5
-    pointer_accel 0.25
+    pointer_accel 0.5
 }
-
-input type:pointer pointer_accel 0.25
 
 bindsym $mod+h focus left
 bindsym $mod+j focus down
