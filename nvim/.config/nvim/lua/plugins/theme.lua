@@ -1,28 +1,27 @@
 return {
   {
-    'sainnhe/gruvbox-material',
+    'folke/tokyonight.nvim',
     lazy = false,
     priority = 1000,
-    config = function()
-      -- Optionally configure and load the colorscheme
-      -- directly inside the plugin declaration.
-      vim.g.gruvbox_material_enable_italic = true
-      vim.cmd.colorscheme('gruvbox-material')
-      vim.api.nvim_set_hl(0, "CmpPmenu", {
-        bg = "#1e22ff", -- change to your desired color
-      })
-    end
+    opts = {
+      style = 'night', -- matches ghostty's dark blue-grey default
+      on_colors = function(colors)
+        -- match ghostty's background (#20242b, darker than stock)
+        colors.bg = '#20242b'
+        colors.bg_dark = '#191d23'
+        colors.bg_float = '#191d23'
+        colors.bg_popup = '#191d23'
+        colors.bg_sidebar = '#20242b'
+        colors.bg_statusline = '#191d23'
+        -- match ghostty's default foreground (near-white) instead of
+        -- tokyonight's light-blue fg
+        colors.fg = '#e6e6e6'
+        colors.fg_dark = '#a9b1d6'
+      end,
+    },
+    config = function(_, opts)
+      require('tokyonight').setup(opts)
+      vim.cmd.colorscheme('tokyonight')
+    end,
   },
-  --   {
-  --   "vague-theme/vague.nvim",
-  --   lazy = false, -- make sure we load this during startup if it is your main colorscheme
-  --   priority = 1000, -- make sure to load this before all the other plugins
-  --   config = function()
-  --     -- NOTE: you do not need to call setup if you don't want to.
-  --     require("vague").setup({
-  --       -- optional configuration here
-  --     })
-  --     vim.cmd("colorscheme vague")
-  --   end
-  -- }
 }

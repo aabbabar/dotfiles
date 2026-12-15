@@ -1,1 +1,7 @@
 # Shared Ghostty configuration; stows to ~/.config/ghostty/config.
+
+# Two shades darker than Ghostty's stock #282c34. tmux paints its panes,
+# status line and popups with the terminal background, so this propagates;
+# nvim's tokyonight theme is kept in sync.
+background = #20242b
+selection-foreground = #20242b

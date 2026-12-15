@@ -223,6 +223,13 @@ stow -d ~/dotfiles -t ~ -D <pkg>     # unstow
     manager survives logout, so tmux sessions persist
     across relogins; also required for ydotool group membership to
     apply without losing tmux state.
+17. Terminal background (2026-12-14): Ghostty's background is pinned to
+    `#20242b` (two shades darker than its stock `#282c34`), with
+    selection-foreground matching. nvim's tokyonight theme, lualine and
+    float highlights follow at `#20242b` / `#191d23`. tmux deliberately
+    keeps `status-style bg=default` (and default popups) so panes,
+    status line and popups inherit whatever Ghostty uses. Desktop
+    gruvbox `#282828` configs (sway/fuzzel/mako) are unchanged.
 
 ## Machine status
 

@@ -230,8 +230,8 @@ vim.api.nvim_create_autocmd('FileType', {
 
 vim.lsp.enable({ "lua_ls", "yamlls", "ts_ls", "eslint", "gopls", "clangd", "marksman", "arduino_language_server" })
 
-vim.api.nvim_set_hl(0, "NormalFloat", { bg = "#282828" })
-vim.api.nvim_set_hl(0, "FloatBorder", { bg = "#282828" })
+vim.api.nvim_set_hl(0, "NormalFloat", { bg = "#191d23" })
+vim.api.nvim_set_hl(0, "FloatBorder", { bg = "#191d23" })
 
 local function copy_to_clipboard(text)
   vim.fn.setreg("+", text)
