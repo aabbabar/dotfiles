@@ -58,7 +58,7 @@
   users.users."aabb" = {
     isNormalUser = true;
     description = "aabbabar";
-    extraGroups = [ "networkmanager" "wheel" "ydotool" ];
+    extraGroups = [ "networkmanager" "wheel" "ydotool" "docker" ];
     linger = true;
     shell = pkgs.zsh;
     packages = with pkgs; [];
@@ -92,6 +92,8 @@
     gcc
     git
     gh
+    gopls
+    go
     gnumake
     jq
     libnotify
@@ -99,6 +101,7 @@
     libva-utils
     mako
     neovim
+    nodejs_22
     pi.packages.${pkgs.stdenv.hostPlatform.system}.default
     pulsemixer
     pure-prompt
@@ -119,6 +122,8 @@
   ];
 
   services.mullvad-vpn.enable = true;
+
+  virtualisation.docker.enable = true;
 
   # Power management: battery charge thresholds for longevity (dual battery)
   services.tlp = {
