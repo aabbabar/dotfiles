@@ -51,6 +51,7 @@ deliberate future migration.
 | `fuzzel/.config/fuzzel/fuzzel.ini` | `~/.config/fuzzel/fuzzel.ini` | stowed | via setup.sh |
 | `mako/.config/mako/config` | `~/.config/mako/config` | stowed | via setup.sh |
 | `gammastep/.config/gammastep/config.ini` | `~/.config/gammastep/config.ini` | stowed | via setup.sh |
+| `zathura/.config/zathura/zathurarc` | `~/.config/zathura/zathurarc` | stowed | via setup.sh |
 | `workmux/**` | `~/.config/workmux/**`, `~/.zsh/worktrees.zsh`, `~/.copilot/hooks/workmux-status.json` | not stowed (deferred) | via setup.sh |
 
 ## Agent rules (binding)
@@ -230,6 +231,11 @@ stow -d ~/dotfiles -t ~ -D <pkg>     # unstow
     keeps `status-style bg=default` (and default popups) so panes,
     status line and popups inherit whatever Ghostty uses. Desktop
     gruvbox `#282828` configs (sway/fuzzel/mako) are unchanged.
+18. Zathura theme (2026-12-20): gruvbox dark via `recolor` in the
+    `zathura` stow package. Page paper `#282828` / ink `#ebdbb2` with
+    `recolor-keephue` so figures and links keep their hue; UI chrome on
+    the same palette as mako/fuzzel (accent `#83a598`, dim bg `#1d2021`).
+    Press `r` in zathura to flip a document back to its original colors.
 
 ## Machine status
 
