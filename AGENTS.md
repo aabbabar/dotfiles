@@ -53,6 +53,7 @@ deliberate future migration.
 | `gammastep/.config/gammastep/config.ini` | `~/.config/gammastep/config.ini` | stowed | via setup.sh |
 | `zathura/.config/zathura/zathurarc` | `~/.config/zathura/zathurarc` | stowed | via setup.sh |
 | `workmux/**` | `~/.config/workmux/**`, `~/.zsh/worktrees.zsh`, `~/.copilot/hooks/workmux-status.json` | not stowed (deferred) | via setup.sh |
+| `pi/.pi/agent/{AGENTS.md,settings.json,keybindings.json,skills/ask/}` | `~/.pi/agent/…` (file-level links; the directory stays real — Pi writes sessions/models-store there; `auth.json`/`trust.json` never managed) | stowed (2026-12-22) | via setup.sh |
 
 ## Agent rules (binding)
 
@@ -236,6 +237,12 @@ stow -d ~/dotfiles -t ~ -D <pkg>     # unstow
     `recolor-keephue` so figures and links keep their hue; UI chrome on
     the same palette as mako/fuzzel (accent `#83a598`, dim bg `#1d2021`).
     Press `r` in zathura to flip a document back to its original colors.
+19. Pi agent config (2026-12-22): the `pi` stow package owns
+    `~/.pi/agent/AGENTS.md` (global, always-loaded agent rules: edit-tool
+    discipline, inspect-before-edit, call-cost discipline), `settings.json`,
+    `keybindings.json` and `skills/ask/`. Credentials (`auth.json`),
+    `trust.json`, `models-store.json` and `sessions/` stay unmanaged.
+    `AGENTS.md` is billed on every turn — keep it to three rules.
 
 ## Machine status
 

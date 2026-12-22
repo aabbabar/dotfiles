@@ -1,0 +1,18 @@
+{
+  "lastChangelogVersion": "1.8.0",
+  "defaultProvider": "opencode-go",
+  "defaultModel": "glm-5.4",
+  "compaction": {
+    "enabled": false
+  },
+  "showHardwareCursor": false,
+  "editorPaddingX": 2,
+  "outputPad": 1,
+  "hideThinkingBlock": false,
+  "markdown": {
+    "mermaid": "streaming"
+  },
+  "tuiMode": "fullscreen",
+  "theme": "system",
+  "defaultThinkingLevel": "low"
+}
