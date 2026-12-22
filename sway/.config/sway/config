@@ -51,6 +51,8 @@ bindsym $mod+Shift+q kill
 bindsym $mod+Shift+e exec swaymsg exit
 bindsym $mod+Ctrl+Shift+l exec swaylock -c 282828
 bindsym $mod+d exec fuzzel
+# ydotool, not wtype: wtype's virtual-keyboard keymap mangles shift-modified
+# characters in ghostty. Tradeoff: ASCII-only paste. See DECISIONS.md.
 bindsym $mod+Shift+v exec cliphist list | sed 's/\t/ /' | fuzzel --dmenu --width=100 --lines=15 | sed 's/ /\t/' | cliphist decode | ydotool type -d 0 -H 0 -f -
 
 bindsym --locked XF86MonBrightnessUp exec brightnessctl set +5%

@@ -27,9 +27,10 @@
     };
 
   # Encrypted swap partition (nvme0n1p3, LUKS UUID 9dab28e0-…) deliberately
-  # unused — see AGENTS.md ("zram skipped, swap unused"). Kept off swapDevices
-  # because the mapper device is never opened, which made every switch wait
-  # out the 90s systemd device-job timeout for it.
+  # unused — see DECISIONS.md ("Swap partition left unused"). Kept off
+  # swapDevices because the mapper device is never opened; enabling it made
+  # every switch wait out the 90s systemd device-job timeout (it looks like
+  # polkit.service hanging — that is a red herring).
 
   swapDevices = [ ];
 
