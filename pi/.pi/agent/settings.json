@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.11.0",
   "defaultProvider": "opencode-go",
   "defaultModel": "glm-5.4",
   "compaction": {
