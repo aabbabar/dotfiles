@@ -43,6 +43,7 @@ bindsym $mod+Shift+4 move container to workspace number 4
 bindsym $mod+Shift+5 move container to workspace number 5
 
 bindsym $mod+Tab workspace back_and_forth
+bindsym $mod+Shift+Right move workspace to output right
 
 bindsym $mod+Return exec ghostty
 bindsym $mod+shift+w exec librewolf
