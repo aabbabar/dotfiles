@@ -14,5 +14,9 @@
   },
   "tuiMode": "fullscreen",
   "theme": "system",
-  "defaultThinkingLevel": "low"
+  "defaultThinkingLevel": "low",
+  "enabledModels": [
+    "opencode-go/glm-5.4",
+    "opencode-go/glm-5.3-flash"
+  ]
 }
