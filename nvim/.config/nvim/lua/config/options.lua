@@ -4,6 +4,7 @@ vim.g.maplocalleader = "\\"
 vim.o.termguicolors = true
 vim.o.showmode = false
 vim.o.winborder = "rounded"
+vim.o.showtabline = 0
 
 vim.o.tabstop = 2
 vim.o.shiftwidth = 2

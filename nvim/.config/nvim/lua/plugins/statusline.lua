@@ -48,12 +48,22 @@ return {
         globalstatus = true,
       },
       sections = {
+        lualine_b = {'branch'},
         lualine_c = {
           {
-            'filename',
-            path = 1, -- 0 = just filename, 1 = relative path, 2 = absolute path, 3 = filename and parent dir
+            'tabs',
+            mode = 2,
+            path = 1,
+            max_length = vim.o.columns,
+            use_mode_colors = true,
+            tabs_color = {
+              active = { fg = colors.black, bg = colors.blue, gui='bold' },
+              inactive = { fg = colors.fg_dark, bg = colors.bg_dark }
+            }
           },
         },
+        lualine_x = {'diagnostics', 'diff'},
+        lualine_y = {'encoding','filesize', 'filetype'}
       },
     })
   end
