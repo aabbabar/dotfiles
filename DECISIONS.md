@@ -147,8 +147,15 @@ reasoning is not already visible in the config as a comment.
 
 - **`pi` stow package** (68b0b3f) links individual files into
   `~/.pi/agent` — `AGENTS.md`, `settings.json`, `keybindings.json`,
-  `skills/ask/` — rather than the directory, because Pi writes
+  `skills/ask/`, `extensions/youtube-transcript.ts` — rather than the
+  directory, because Pi writes
   `sessions/` and `models-store.json` there. `auth.json` and
   `trust.json` are never managed. The global `~/.pi/agent/AGENTS.md` is
   billed every turn and kept to three rules (edit-tool discipline,
   inspect-before-edit, call-cost discipline).
+- **`youtube_transcript` extension** shells out to `yt-dlp` (a system
+  package) for YouTube captions; a keyless pure-Node fetch is no longer
+  possible since YouTube gates the `timedtext` endpoint behind a
+  proof-of-origin token. Falls back to `nix shell nixpkgs#yt-dlp` when
+  `yt-dlp` is not on `PATH`. Full transcripts are cached under
+  `~/.cache/pi/youtube-transcripts/`.

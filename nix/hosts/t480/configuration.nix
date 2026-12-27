@@ -86,6 +86,7 @@
     chafa
     cliphist
     fd
+    ffmpeg
     fzf
     fuzzel
     gammastep
@@ -116,6 +117,7 @@
     ungoogled-chromium
     vlc
     wl-clipboard
+    yt-dlp
     zathura
     zsh-syntax-highlighting
     zoxide
