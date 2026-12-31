@@ -106,6 +106,7 @@
     pi.packages.${pkgs.stdenv.hostPlatform.system}.default
     pulsemixer
     pure-prompt
+    ranger
     ripgrep
     nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.sesh
     stow
