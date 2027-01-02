@@ -103,6 +103,7 @@
     mako
     neovim
     nodejs_22
+    opencode
     pi.packages.${pkgs.stdenv.hostPlatform.system}.default
     pulsemixer
     pure-prompt
